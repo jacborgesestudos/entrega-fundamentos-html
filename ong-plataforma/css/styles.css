@@ -1,0 +1,102 @@
+/* Mobile-first simples e legível */
+:root {
+  --primary: #0b5e88;
+  --muted: #666;
+  --max-width: 900px;
+  --radius: 8px;
+}
+
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  color: #111;
+  line-height: 1.6;
+  padding-bottom: 40px;
+}
+
+.site-header {
+  background: var(--primary);
+  color: #fff;
+  padding: 12px;
+}
+.nav { max-width: var(--max-width); margin: 0 auto; display:flex; align-items:center; justify-content:space-between; }
+.brand { color: white; text-decoration:none; font-weight:700; font-size:1.1rem; }
+.nav-links { list-style:none; margin:0; padding:0; display:flex; gap:12px; }
+.nav-links a { color: white; text-decoration:none; font-weight:600; }
+
+main { max-width: var(--max-width); margin: 24px auto; padding: 0 16px; }
+
+.hero { padding: 24px 0; }
+.hero h1 { margin: 0 0 10px; font-size:1.6rem; }
+.btn { background:var(--primary); color:white; border:none; padding:10px 14px; border-radius:6px; text-decoration:none; cursor:pointer; display:inline-block; }
+.btn.outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); margin-left:8px; }
+
+.about, .features { margin-top: 18px; }
+.projects { display:grid; grid-template-columns: 1fr; gap:12px; }
+
+.project-card { border:1px solid #eee; padding:12px; border-radius:8px; background:#fff; }
+.project-card img { height:140px; width:100%; object-fit:cover; background:#f3f3f3; display:block; margin-bottom:8px; }
+
+.form-section { background:#fff; padding:12px; border-radius:8px; border:1px solid #eee; }
+form label { display:block; margin-top:10px; font-weight:600; }
+form input, form select { width:100%; padding:10px; border-radius:6px; border:1px solid #ccc; margin-top:6px; }
+.form-actions { margin-top:12px; }
+
+#formMessage { margin-top:12px; color:var(--muted); }
+
+/* Desktop */
+@media(min-width:700px){
+  .projects { grid-template-columns: repeat(2,1fr); }
+  .hero h1 { font-size:2rem; }
+}
+
+/* Responsividade para tablets */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 10px;
+  }
+
+  main {
+    padding: 40px 10px;
+  }
+
+  .intro, .mission, .values {
+    padding: 30px 20px;
+  }
+
+  .intro h2, .mission h2, .values h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  nav a {
+    margin: 5px;
+    font-size: 0.9rem;
+  }
+
+  .intro h2, .mission h2, .values h2 {
+    font-size: 1.5rem;
+  }
+
+  .intro p, .mission p, .values p {
+    font-size: 1rem;
+  }
+
+  .values li {
+    font-size: 0.95rem;
+  }
+}

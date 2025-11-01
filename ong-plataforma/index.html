@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plataforma Solidária</title>
+
+  <!-- Fonte e ícones -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #74b9ff, #a29bfe);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffeaa7;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+      gap: 40px;
+    }
+
+    .intro, .mission, .values {
+      max-width: 800px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+    }
+
+    .intro h2, .mission h2, .values h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #ffeaa7;
+    }
+
+    .intro p, .mission p, .values p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .values ul {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    .values li {
+      font-size: 1.05rem;
+      margin: 10px 0;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 10px 15px;
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    .values li i {
+      color: #ffeaa7;
+      margin-right: 10px;
+    }
+
+    .intro em {
+      font-style: normal;
+      display: inline-block;
+      margin-top: 25px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 10px 20px;
+      border-radius: 30px;
+      color: #fff;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1><i class="fa-solid fa-hands-holding-heart"></i> Plataforma Solidária</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Bem-vindo!</h2>
+      <p>
+        Nossa plataforma conecta <strong>voluntários, doadores e ONGs</strong>.  
+        Faça parte dessa rede solidária e ajude a transformar vidas!
+      </p>
+      <em>🌍 Juntos, podemos fazer a diferença!</em>
+    </section>
+
+    <section class="mission">
+      <h2><i class="fa-solid fa-bullseye"></i> Nossa Missão</h2>
+      <p>
+        Promover a solidariedade e a inclusão social, conectando pessoas e organizações em prol do bem comum.
+        Acreditamos que cada gesto de ajuda transforma vidas e constrói um futuro mais humano e sustentável.
+      </p>
+    </section>
+
+    <section class="values">
+      <h2><i class="fa-solid fa-star"></i> Nossos Valores</h2>
+      <ul>
+        <li><i class="fa-solid fa-heart"></i> <strong>Empatia:</strong> Colocar-se no lugar do outro para compreender e agir com compaixão.</li>
+        <li><i class="fa-solid fa-hand-holding-heart"></i> <strong>Solidariedade:</strong> Unir forças e corações para gerar impacto positivo.</li>
+        <li><i class="fa-solid fa-scale-balanced"></i> <strong>Transparência:</strong> Atuar com ética, clareza e responsabilidade em todas as ações.</li>
+        <li><i class="fa-solid fa-leaf"></i> <strong>Sustentabilidade:</strong> Contribuir para um desenvolvimento equilibrado e consciente.</li>
+        <li><i class="fa-solid fa-people-group"></i> <strong>Colaboração:</strong> Acreditar no poder do trabalho coletivo e da união de propósitos.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Plataforma Solidária - Universidade Cruzeiro do Sul.</p>
+  </footer>
+</body>
+</html>
